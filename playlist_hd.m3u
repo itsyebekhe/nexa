@@ -134,9 +134,6 @@ https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SNNTV.ir" tvg-name="SNNTV.ir" group-title="IR" tvg-language="fas" tvg-quality="576i",SNNTV.ir
 https://live2.snn.ir/hls/snn2_hd720/index.m3u8
 
-#EXTINF:-1 tvg-id="T2Movies.ir" tvg-name="T2Movies.ir" group-title="IR" tvg-language="fas" tvg-quality="720p",T2Movies.ir
-https://ca-rt.onetv.app/T2Movies/index-0.m3u8?token=onetv202
-
 #EXTINF:-1 tvg-id="Tamasha.ir" tvg-name="Tamasha.ir" group-title="IR" tvg-language="fas" tvg-quality="576i",Tamasha.ir
 https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
 
