@@ -183,6 +183,9 @@ https://ncdn.telewebion.ir/tv4/live/playlist.m3u8
 https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IRIBOmid.ir" tvg-name="IRIBOmid.ir" group-title="IR" tvg-language="fas" tvg-quality="576i",IRIBOmid.ir
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8
+
+#EXTINF:-1 tvg-id="IRIBOmid.ir" tvg-name="IRIBOmid.ir" group-title="IR" tvg-language="fas" tvg-quality="576i",IRIBOmid.ir
 https://ncdn.telewebion.ir/omid/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IRIBUHD.ir" tvg-name="IRIBUHD.ir" group-title="IR" tvg-language="fas" tvg-quality="2160p",IRIBUHD.ir
@@ -268,6 +271,9 @@ https://mohabathls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="MohabatTV.us" tvg-name="MohabatTV.us" group-title="US" tvg-language="fas" tvg-quality="480i",MohabatTV.us
 http://media.mohabat.tv:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NamayeshTV.ir" tvg-name="NamayeshTV.ir" group-title="IR" tvg-language="fas" tvg-quality="576i",NamayeshTV.ir
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8
 
 #EXTINF:-1 tvg-id="NamayeshTV.ir" tvg-name="NamayeshTV.ir" group-title="IR" tvg-language="fas" tvg-quality="576i",NamayeshTV.ir
 https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8
@@ -427,6 +433,9 @@ https://t2hls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="TabarestanTV.ir" tvg-name="TabarestanTV.ir" group-title="IR" tvg-language="fas" tvg-quality="576i",TabarestanTV.ir
 https://ncdn.telewebion.ir/tabarestan/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Tamasha.ir" tvg-name="Tamasha.ir" group-title="IR" tvg-language="fas" tvg-quality="576i",Tamasha.ir
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8
 
 #EXTINF:-1 tvg-id="Tapesh2.us" tvg-name="Tapesh2.us" group-title="US" tvg-language="fas" tvg-quality="480i",Tapesh2.us
 https://maxtvhls.wns.live/hls/stream.m3u8
